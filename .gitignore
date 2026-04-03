@@ -13,3 +13,8 @@ Thumbs.db
 *.swo
 
 # Docker volumes (managed by Docker)
+node_modules/
+.next/
+.env*
+build/
+.DS_Store
